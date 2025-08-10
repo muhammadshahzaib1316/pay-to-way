@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "730843414828",
+    "project_id": "ewallet-22f56",
+    "storage_bucket": "ewallet-22f56.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:730843414828:android:cdd3b6ec601d0a2c17ac89",
+        "android_client_info": {
+          "package_name": "com.example.cashtransferapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1-087Lt7qCixth-oWxEhDaLoaustD21I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
